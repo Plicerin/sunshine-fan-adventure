@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sunshine: A Fan Adventure</title>
+<meta name="description" content="A free, unofficial point-and-click fan game of the film Sunshine (2007), in the style of early-90s VGA adventure games.">
+<meta property="og:title" content="Sunshine: A Fan Adventure">
+<meta property="og:description" content="A free, unofficial point-and-click fan game of the film Sunshine (2007).">
+<meta property="og:image" content="https://plicerin.github.io/sunshine-fan-adventure/shots/hero.png">
+<link rel="icon" href="favicon.png">
+<style>
+  :root {
+    --bg: #07080d;
+    --panel: #10131c;
+    --line: #262e3c;
+    --text: #d9dce4;
+    --dim: #8a92a3;
+    --sun: #ffb347;
+    --sun-hot: #ffd884;
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--bg); }
+  body {
+    margin: 0;
+    color: var(--text);
+    font: 16px/1.6 ui-monospace, "Cascadia Mono", Consolas, "Courier New", monospace;
+  }
+  a { color: var(--sun-hot); }
+  img.px { image-rendering: pixelated; image-rendering: crisp-edges; display: block; width: 100%; height: auto; }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 0 20px; }
+  header { border-bottom: 1px solid var(--line); background: #000; }
+  header img { max-height: 70vh; object-fit: cover; }
+  h1 {
+    margin: 28px 0 4px;
+    font-size: clamp(26px, 5vw, 40px);
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--sun);
+  }
+  .tag { color: var(--dim); margin: 0 0 24px; }
+  h2 {
+    margin: 48px 0 12px;
+    font-size: 18px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--sun);
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 6px;
+  }
+  .download {
+    display: flex; flex-wrap: wrap; align-items: center; gap: 16px;
+    background: var(--panel); border: 1px solid var(--line); padding: 18px 20px; margin: 8px 0 0;
+  }
+  .button {
+    display: inline-block; padding: 12px 22px;
+    background: var(--sun); color: #1a0f05; font-weight: bold; text-decoration: none;
+    letter-spacing: 0.05em; text-transform: uppercase;
+  }
+  .button:hover, .button:focus { background: var(--sun-hot); }
+  .download small { color: var(--dim); }
+  .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 12px; }
+  figure { margin: 0; background: var(--panel); border: 1px solid var(--line); }
+  figcaption { padding: 6px 10px; color: var(--dim); font-size: 14px; }
+  ul { padding-left: 1.2em; }
+  li { margin: 4px 0; }
+  kbd { border: 1px solid var(--line); background: var(--panel); padding: 0 5px; font: inherit; }
+  .note { color: var(--dim); font-size: 14px; }
+  footer { margin: 56px 0 0; padding: 20px 0 40px; border-top: 1px solid var(--line); color: var(--dim); font-size: 14px; }
+</style>
+</head>
+<body>
+<header>
+  <img class="px" src="shots/hero.png" alt="Title screen: the ship Icarus II in silhouette against the Sun." width="960" height="450">
+</header>
+
+<main class="wrap">
+  <h1>Sunshine: A Fan Adventure</h1>
+  <p class="tag">A free, unofficial point-and-click fan game of the film <i>Sunshine</i> (2007).</p>
+
+  <p>The Sun is dying. Icarus II carries a bomb the size of Manhattan to restart it, with eight crew
+  and no way home if it fails. You are Capa, the physicist who has to make the bomb work. Sixteen
+  months out, the ship picks up a signal from Icarus I, the mission that vanished seven years
+  before.</p>
+
+  <p>The game follows the film's story in three parts, told the way early-90s adventure games told
+  stories: 320&times;200 pixel art, a verb bar, puzzles and conversations. Every line is
+  voiced.</p>
+
+  <div class="download">
+    <a class="button" href="https://github.com/Plicerin/sunshine-fan-adventure/releases/latest/download/Sunshine-Fan-Adventure-0.9.zip">Download for Windows</a>
+    <small>Version 0.9 &middot; 100 MB zip &middot; Windows 10 or 11, 64-bit</small>
+  </div>
+
+  <h2>Screenshots</h2>
+  <div class="gallery">
+    <figure><img class="px" src="shots/observation.png" alt="Capa in the Observation Room, the Sun's glare filling the window." loading="lazy"><figcaption>The Observation Room</figcaption></figure>
+    <figure><img class="px" src="shots/meeting.png" alt="The crew gathered on the Flight Deck." loading="lazy"><figcaption>The crew meet on the Flight Deck</figcaption></figure>
+    <figure><img class="px" src="shots/comms.png" alt="Harvey at the Comms console." loading="lazy"><figcaption>Comms</figcaption></figure>
+    <figure><img class="px" src="shots/suit_room.png" alt="The Suit Room with two gold spacesuits." loading="lazy"><figcaption>The Suit Room</figcaption></figure>
+    <figure><img class="px" src="shots/shield.png" alt="Two suited figures on the outside of the heat shield." loading="lazy"><figcaption>Out on the shield</figcaption></figure>
+    <figure><img class="px" src="shots/garden.png" alt="The Oxygen Garden." loading="lazy"><figcaption>The Oxygen Garden</figcaption></figure>
+    <figure><img class="px" src="shots/i1_airlock.png" alt="The crew in a dark airlock, lit by hand lamps." loading="lazy"><figcaption>Aboard Icarus I</figcaption></figure>
+    <figure><img class="px" src="shots/i1_deck.png" alt="The dead flight deck of Icarus I." loading="lazy"><figcaption>Icarus I's flight deck</figcaption></figure>
+    <figure><img class="px" src="shots/i1_garden.png" alt="Icarus I's overgrown garden." loading="lazy"><figcaption>Icarus I's garden, seven years on</figcaption></figure>
+  </div>
+
+  <h2>Playing</h2>
+  <ul>
+    <li>Unzip the folder anywhere and run <b>Sunshine Fan Adventure.exe</b>. Nothing is installed.</li>
+    <li>The exe isn't signed, so Windows may say "Windows protected your PC". Click <b>More info</b>, then <b>Run anyway</b>.</li>
+    <li>Click to walk, pick a verb from the bar, then click what to use it on.</li>
+    <li>Double-click, or hold <kbd>Shift</kbd> and click, to run. Double-click a door to go straight through it.</li>
+    <li><kbd>J</kbd> opens Capa's notes, with what he's meant to be doing next.</li>
+    <li>Hold <kbd>Tab</kbd> to show everything you can click in a room.</li>
+    <li><kbd>Space</kbd> skips a line. <kbd>Esc</kbd> opens the menu. <kbd>F5</kbd> quick-saves, <kbd>F9</kbd> quick-loads.</li>
+    <li>The game saves itself every time you enter a room.</li>
+    <li><b>Chapters</b>, on the title screen, replays any chapter you've finished.</li>
+  </ul>
+
+  <h2>Feedback</h2>
+  <p>This is a test version. If something breaks, gets you stuck, or just looks wrong,
+  <a href="https://github.com/Plicerin/sunshine-fan-adventure/issues">open an issue</a> with the room
+  you were in, what you'd just done, and a screenshot if you can.</p>
+
+  <h2>About</h2>
+  <p>A fan project, made for the love of the film. It's free, it isn't for sale, and it never will
+  be. It isn't affiliated with or endorsed by the film's makers or rights holders; the film, its
+  story and its characters belong to their owners.</p>
+  <p>The art, writing, music and almost all the sound are original to this game. A few designs from
+  the film are followed on purpose (the gold suits, the ships, the Oxygen Garden and a couple of
+  rooms), along with one line of the film's dialogue and the Icarus I beacon. Each is listed in the
+  <a href="https://github.com/Plicerin/sunshine-fan-adventure/blob/main/CREDITS.md">credits</a>, and
+  will be changed or removed if the rights holders ask.</p>
+  <p class="note">Voices are ElevenLabs text-to-speech, from stock library voices; none copies or imitates the film's cast. Built with Godot 4.6 and the Godot Adventure Engine.</p>
+</main>
+
+<footer>
+  <div class="wrap">Sunshine: A Fan Adventure &middot; a free, unofficial fan game &middot; <a href="https://github.com/Plicerin/sunshine-fan-adventure">GitHub</a></div>
+</footer>
+</body>
+</html>
